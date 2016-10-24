@@ -14,7 +14,7 @@ Lights should turn off when:
 So for these to work, we need to create 6 flows in Homey's flow editor.
 One of the issues with the above flows, is that if movement triggers the lights to switch on, the lights will automatically switch off when no movement is detected anymore.
 So reading your book, or surfing the Athom forums suddenly takes place in darkness. We would need to get up and flick the wall switch, or ask Homey by speech to switch on the lights.
-New world problems, but still annoying. We can fix this quite easily using Patrick Sannes' great Better Logic app, but it makes the flows more complex, as well.
+New world problems, but still annoying. We can fix this quite easily using Patrick Sannes' great [Better Logic app](https://apps.athom.com/app/net.i-dev.betterlogic), but it makes the flows more complex, as well.
 
 ### Things get a bit more complicated
 Things get a little more complicated when I wanted to have a couple of flows that would switch off and switch on the lights:
