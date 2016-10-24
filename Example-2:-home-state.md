@@ -13,22 +13,34 @@ Add the following actions:
 | Come home     | Yes           | No            | None.         |
 | Go on holiday | Yes           | No            | None.         |
 
+## Triggering flows
+These flows will trigger based on time, devices, etc and will execute actions from the State Control app.
 
-## Flows
-You need a way to trigger the different states. Below flows are based on my home, so you may not have these devices to trigger the states.
-
-### Triggering flows
-| Action        | Trigger       | Condition     | Do            |
+| Flow          | Trigger       | Condition     | Do            |
 | ------------- | ------------- | ------------- | ------------- |
-| Wake up at 06:00 | The time is 06:00 | None. | Execute action "Awake" |
-| Go to sleep at 01:00 | The time is 01:00 | None. | Execute action "Go to sleep" |
-| Go to sleep when we tell Homey | We say "goodnight" | None. | Execute action "Go to sleep" |
-| Go to sleep using remote | Remote control in bedroom is double clicked | None. | Execute action "Go to sleep" |
-| Go away from home | Keypad armed | None. | Execute action "Go away" |
-| Come home | Keypad disarmed | None. | Execute action "Come home" |
-| Go on holiday| State of "Home" changed to "On holiday" | None. | Execute action "Go on holiday" |
+| Wake up at 06:00 | The time is 06:00 | None | Execute action "Awake" |
+| Go to sleep at 01:00 | The time is 01:00 | None | Execute action "Go to sleep" |
+| Go to sleep when we tell Homey | We say "goodnight" | None | Execute action "Go to sleep" |
+| Go to sleep using remote | Remote control in bedroom is double clicked | None | Execute action "Go to sleep" |
+| Go away from home | Keypad armed | None | Execute action "Go away" |
+| Come home | Keypad disarmed | None | Execute action "Come home" |
+| Go on holiday| State of "Home" changed to "On holiday" | None | Execute action "Go on holiday" |
 Note: when we go on a holiday, we need to set the "Home" section's state manually to "On holiday".
 
 ### Performing flows
+These flows will be executed when the triggerable actions from the State Control app are triggered.
 
-## Using the state
+| Flow          | Trigger       | Condition     | Do            |
+| ------------- | ------------- | ------------- | ------------- |
+| Awake         | Action "Awake" is triggered | None | Switch on heating |
+| Sleep         | Action "Go to sleep" is triggered | None | Switch off heating, switch off all lights (some with a delay), lock the door |
+| Set alarm     | Action "Go away" is triggered | None | Switch off heating, switch off all lights |
+| Disable alarm | Action "Come home" is triggered | None | Switch on heating (if daytime), switch on light in hallway, unlock the door |
+| Go on holiday | Action "Go on holiday" is triggered | None | Send push message "Have a good trip!"|
+
+### Additional flows
+
+1. If movement is detected when the state is "Away" or "On holiday", sound the sirens, switch on/off all lights repeatedly, send an e-mail, send a push message.
+1. Only switch on lights based on movement if the state is "At home" or "Sleeping".
+
+Note: if the state is "On holiday", none of the above flows will be triggered. This is because we've set the "On holiday" state as priority, which means it can't be overwritten by other states.
