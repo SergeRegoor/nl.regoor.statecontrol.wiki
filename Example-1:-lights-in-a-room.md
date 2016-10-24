@@ -19,6 +19,18 @@ Note: below example is for a single room. In my case I repeated the settings and
 2. We do not want movement to trigger the lights back on, just after we've switched it off manually. Movement may trigger the light back on again after a minute or so.
 
 ## Setting up
+Add a section "Rooms" in the app's settings. Add a section "Living room" to the "Rooms" tab. Add the following states: "Lights off", "Lights manual" and "Lights movement".
+Only the "Lights manual" state has priority, so neither of the other states can overwrite the "Living room" section's state light state.
+Add the following actions:
+
+| Action        | Triggerable   | Performable   | Follow-ups    |
+| ------------- | ------------- | ------------- | ------------- |
+| Switch on | Yes  | No | None |
+| Switch off | Yes | No | None |
+| Movement armed | No | Yes | x |
+| Movement disarmed | No | Yes | x |
+| Manually on | No | Yes | x |
+| Manually off | No | Yes | x |
 
 ## Triggering flows
 
