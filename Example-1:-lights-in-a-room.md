@@ -27,10 +27,10 @@ Add the following actions:
 | ------------- | ------------- | ------------- | ------------- |
 | Switch on | Yes  | No | None |
 | Switch off | Yes | No | None |
-| Movement armed | No | Yes | x |
-| Movement disarmed | No | Yes | x |
-| Manually on | No | Yes | x |
-| Manually off | No | Yes | x |
+| Movement armed | No | Yes | Set state to "Lights movement", set action to "Switch on". No delay. |
+| Movement disarmed | No | Yes | Set state to "Lights off", set action to "Switch off". No delay. |
+| Manually on | No | Yes | Set state to "Lights manual", set action to "Switch on". No delay. |
+| Manually off | No | Yes | Set state to "Lights manual", set action to "Switch off". No delay. Add a second follow-up with a delay of 60 seconds, which sets the state to "Lights off". |
 
 ## Triggering flows
 
