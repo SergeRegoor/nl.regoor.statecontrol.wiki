@@ -9,3 +9,7 @@ The app enables you to keep track of states in your Homey environment, and perfo
 See the [Settings page](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Settings) for an explanation of the app's settings.
 
 ## Examples
+
+1. [Lights in a room](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-1:-lights-in-a-room)
+2. [Home state](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-2:-home-state)
+3. [Daylight](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-3:-daylight)
