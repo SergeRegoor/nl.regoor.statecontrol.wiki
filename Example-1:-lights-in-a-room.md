@@ -56,5 +56,6 @@ As you can see, we do not directly control the dimmer in the room based on movem
 | Must switch off light | Action "Switch off" is triggered | N/A | Switch off dimmer, and (re)set intensity to 100. |
 
 I've created a differentiation between awake/sleeping, so movement will trigger a soft light when we plunder the fridge in the middle of the night, or have to go to the bathroom. In this it's easier on the eyes, we fall to sleep faster, and the wife won't wake up (just to be quiet when ransacking the fridge).
+Tip: you can use another state to keep track of awake/sleeping/etc. See the [home state example](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-2:-home-state)
 
 ## Additional flows
