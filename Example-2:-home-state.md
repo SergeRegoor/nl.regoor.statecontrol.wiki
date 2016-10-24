@@ -20,16 +20,14 @@ You need a way to trigger the different states. Below flows are based on my home
 ### Triggering flows
 | Action        | Trigger       | Condition     | Do            |
 | ------------- | ------------- | ------------- | ------------- |
-| Wake up at 06:00 | The time is 06:00 |  | Execute action "Awake" |
-| Go to sleep at 01:00 | The time is 01:00 |  | Execute action "Go to sleep" |
-| Go to sleep when we tell Homey | We say "goodnight" |  | Execute action "Go to sleep" |
-| Go to sleep using remote | Remote control in bedroom is double clicked |  | Execute action "Go to sleep" |
-| Go away from home | Keypad armed |  | Execute action "Go away" |
-| Come home | Keypad disarmed |  | Execute action "Come home" |
-| Go on holiday| State of "Home" changed to "On holiday" |  | Execute action "Go on holiday" |
-
+| Wake up at 06:00 | The time is 06:00 | None. | Execute action "Awake" |
+| Go to sleep at 01:00 | The time is 01:00 | None. | Execute action "Go to sleep" |
+| Go to sleep when we tell Homey | We say "goodnight" | None. | Execute action "Go to sleep" |
+| Go to sleep using remote | Remote control in bedroom is double clicked | None. | Execute action "Go to sleep" |
+| Go away from home | Keypad armed | None. | Execute action "Go away" |
+| Come home | Keypad disarmed | None. | Execute action "Come home" |
+| Go on holiday| State of "Home" changed to "On holiday" | None. | Execute action "Go on holiday" |
 Note: when we go on a holiday, we need to set the "Home" section's state manually to "On holiday".
-
 
 ### Performing flows
 
