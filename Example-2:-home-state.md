@@ -25,7 +25,8 @@ These flows will trigger based on time, devices, etc and will execute actions fr
 | Go away from home | Keypad armed | Execute action "Go away" |
 | Come home | Keypad disarmed | Execute action "Come home" |
 | Go on holiday| State of "Home" changed to "On holiday" | Execute action "Go on holiday" |
-Note: when we go on a holiday, we need to set the "Home" section's state manually to "On holiday".
+
+Note: when we go on a holiday, we need to set the "Home" section's state manually to "On holiday" in Homey's web interface.
 
 ### Performing flows
 These flows will be executed when the triggerable actions from the State Control app are triggered.
@@ -37,6 +38,8 @@ These flows will be executed when the triggerable actions from the State Control
 | Set alarm     | Action "Go away" is triggered | None | Switch off heating, switch off all lights |
 | Disable alarm | Action "Come home" is triggered | None | Switch on heating (if daytime), switch on light in hallway, unlock the door |
 | Go on holiday | Action "Go on holiday" is triggered | None | Send push message "Have a good trip!"|
+
+Note: see that we don't explicitely do anything when we go on holiday. We let the follow-up action do the work for us!
 
 ### Additional flows
 
