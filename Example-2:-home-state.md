@@ -7,24 +7,24 @@ Add the following actions:
 
 | Action        | Triggerable   | Performable   | Follow-ups    |
 | ------------- | ------------- | ------------- | ------------- |
-| Awake         | Yes           | No            | None.         |
-| Go to sleep   | Yes           | No            | None.         |
-| Go away       | Yes           | No            | None.         |
-| Come home     | Yes           | No            | None.         |
-| Go on holiday | Yes           | No            | None.         |
+| Awake         | Yes           | No            | Set state to "At home". |
+| Go to sleep   | Yes           | No            | Set state to "Sleeping". |
+| Go away       | Yes           | Yes           | Set state to "Away". |
+| Come home     | Yes           | No            | Set state to "At home". |
+| Go on holiday | Yes           | No            | Execute action "Go away" (delay of 5 minutes), and state to "On holiday" (delay of 1 hour) |
 
 ## Triggering flows
 These flows will trigger based on time, devices, etc and will execute actions from the State Control app.
 
-| Flow          | Trigger       | Condition     | Do            |
-| ------------- | ------------- | ------------- | ------------- |
-| Wake up at 06:00 | The time is 06:00 | None | Execute action "Awake" |
-| Go to sleep at 01:00 | The time is 01:00 | None | Execute action "Go to sleep" |
-| Go to sleep when we tell Homey | We say "goodnight" | None | Execute action "Go to sleep" |
-| Go to sleep using remote | Remote control in bedroom is double clicked | None | Execute action "Go to sleep" |
-| Go away from home | Keypad armed | None | Execute action "Go away" |
-| Come home | Keypad disarmed | None | Execute action "Come home" |
-| Go on holiday| State of "Home" changed to "On holiday" | None | Execute action "Go on holiday" |
+| Flow          | Trigger       | Do            |
+| ------------- | ------------- | ------------- |
+| Wake up at 06:00 | The time is 06:00 | Execute action "Awake" |
+| Go to sleep at 01:00 | The time is 01:00 | Execute action "Go to sleep" |
+| Go to sleep when we tell Homey | We say "goodnight" | Execute action "Go to sleep" |
+| Go to sleep using remote | Remote control in bedroom is double clicked | Execute action "Go to sleep" |
+| Go away from home | Keypad armed | Execute action "Go away" |
+| Come home | Keypad disarmed | Execute action "Come home" |
+| Go on holiday| State of "Home" changed to "On holiday" | Execute action "Go on holiday" |
 Note: when we go on a holiday, we need to set the "Home" section's state manually to "On holiday".
 
 ### Performing flows
