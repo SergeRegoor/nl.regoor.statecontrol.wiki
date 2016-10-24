@@ -26,6 +26,9 @@ When such an action is requested (either from a flow card, or by a follow-up), t
 A performable action is an action that can be used as a flow card in the right column of Homey's flow editor, i.e. to execute an action. It is only of any use if follow-ups have been defined (see next paragraph), otherwise a performable action will not do anything.
 
 ## Follow-ups
+Follow-ups are defined for an action, and enable you to do something when the action is performed. You can set both a follow-up state and/or a follow-up action, optionally provided with a delay in seconds.
 
+Please note that if you define both a follow-up state and a follow-up action, the follow-up action will only be executed if the follow-up state could be set, with respect to priority. If no follow-up state is defined, the follow-up action will be triggered anyhow.
 
+See the [light example](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-1:-lights-in-a-room) for a real-world example on how to use follow-ups.
 
