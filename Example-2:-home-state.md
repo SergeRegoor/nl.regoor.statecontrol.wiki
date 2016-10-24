@@ -1,4 +1,4 @@
-The home state example is an implementation to keep track of the state of your home, in regard to presence. We will set up three states: at home, away and sleeping. 
+The home state example is an implementation to keep track of the state of your home, in regard to presence. We will set up four states: at home, away, sleeping and on holiday.
 
 ## Setting up
 Add a section "Variables" in the app's settings. Add a section "Home" to the "Variables" tab. Add the following states: "At home", "Away", "Sleeping" and "On holiday".
@@ -28,7 +28,7 @@ These flows will trigger based on time, devices, etc and will execute actions fr
 
 Note: when we go on a holiday, we need to set the "Home" section's state manually to "On holiday" in Homey's web interface.
 
-### Performing flows
+## Performing flows
 These flows will be executed when the triggerable actions from the State Control app are triggered.
 
 | Flow          | Trigger       | Condition     | Do            |
@@ -41,7 +41,7 @@ These flows will be executed when the triggerable actions from the State Control
 
 Note: see that we don't explicitely do anything when we go on holiday. We let the follow-up action do the work for us!
 
-### Additional flows
+## Additional flows
 
 1. If movement is detected when the state is "Away" or "On holiday", sound the sirens, switch on/off all lights repeatedly, send an e-mail, send a push message.
 1. Only switch on lights based on movement if the state is "At home" or "Sleeping".
