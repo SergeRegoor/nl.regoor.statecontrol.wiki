@@ -17,6 +17,7 @@ I've added the following states in the "States" tab:
 
 ### Section
 Add a section for each room. In the screenshot you can see the sections I have for the following rooms: "Keuken", "Eetkamer", "Zitkamer" and "Slaapkamer" (translate to "Kitchen", "Dining room", "Sitting room" and "Bed room").
+In this example we will focus on the section "Keuken" ("Kitchen").
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-sections.jpg)
 
