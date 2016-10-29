@@ -1,14 +1,34 @@
 # The goal
 
 # The settings you need in State Control
+Head over to the app's settings to start with the basic settings we need to make.
 
 ### Group
+Add a group for the rooms in your home, if you haven't done so already. In my case I've added a group "Kamers" ("rooms" in Dutch). I've enabled the checkbox for events for this group.
 
 ### States
+I've added the following states in the "States" tab:
+
+1. "Licht uit" (translates to "Lights off"): the state for a room when the lights are off.
+2. "Licht handmatig" (translates to "Lights manual"): the state when the lights are on, and have been switched on manually. This state has priority, because we don't want the lights to be switched off automatically when no more movement has been detected.
+3. "Licht beweging" (translates to "Lights movement"): the state when the lights are on, and have been switched on automatically when movement has been detected. We don't want this state to have priority.
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-states.jpg)
 
 ### Section
+Add a section for each room. In the screenshot you can see the sections I have for the following rooms: "Keuken", "Eetkamer", "Zitkamer" and "Slaapkamer" (translate to "Kitchen", "Dining room", "Sitting room" and "Bed room").
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-sections.jpg)
 
 ### Flow actions
+We need flow actions to be able to execute in our flows. I've added the following actions:
+
+1. "Licht beweging aan" (translates to "Light movement on"): we will execute this action when movement has been detected.
+2. "Licht beweging uit" (translates to "Light movement off"): this will be executed when no more movement has been detected.
+3. "Licht handmatig aan" (translates to "Light manually on"): executed when we flick the wall switch, or when we tell Homey to switch on the lights.
+4. "Licht handmatig uit" (translates to "Light manually off"): executed when we flick the wall switch, or when we tell Homey to switch off the lights.
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-sections.jpg)
 
 ### Flow triggers
 
