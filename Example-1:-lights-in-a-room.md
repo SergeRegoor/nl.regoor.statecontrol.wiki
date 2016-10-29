@@ -31,13 +31,13 @@ I've added the following states in the "States" tab:
 2. "Licht handmatig" (translates to "Lights manual"): the state when the lights are on, and have been switched on manually. This state has priority, because we don't want the lights to be switched off automatically when no more movement has been detected.
 3. "Licht beweging" (translates to "Lights movement"): the state when the lights are on, and have been switched on automatically when movement has been detected. We don't want this state to have priority.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-states.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-settings-states.jpg)
 
 ### 1.3. Section
 Add a section for each room. In the screenshot you can see the sections I have for the following rooms: "Keuken", "Eetkamer", "Zitkamer" and "Slaapkamer" (translate to "Kitchen", "Dining room", "Sitting room" and "Bed room").
 In this example we will focus on the section "Keuken" ("Kitchen").
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-sections.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-settings-sections.jpg)
 
 ### 1.4. Flow actions
 We need flow actions to be able to execute in our flows. I've added the following actions:
@@ -47,7 +47,7 @@ We need flow actions to be able to execute in our flows. I've added the followin
 3. "Licht handmatig aan" (translates to "Light manually on"): executed when we flick the wall switch, or when we tell Homey to switch on the lights.
 4. "Licht handmatig uit" (translates to "Light manually off"): executed when we flick the wall switch, or when we tell Homey to switch off the lights.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-actions.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-settings-actions.jpg)
 
 ### 1.5. Flow triggers
 We need flow triggers to be able to use in our flows, to determine when something needs to be done. I've added the following triggers:
@@ -55,49 +55,49 @@ We need flow triggers to be able to use in our flows, to determine when somethin
 1. "Doe licht aan" (translates to "Put on the lights"): when State Control decides the lights need to be physically switched on, this trigger is used. We will use it later in a flow.
 2. "Doe licht uit" (translates to "Put off the lights"): when State Control decides the lights need to be physically switched off, this trigger is used. We will use it later in a flow.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-triggers.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-settings-triggers.jpg)
 
 # 2. Flows
 
 ### 2.1. Motion has been detected
 When movement has been detected and it's dark, execute the action "Licht beweging aan" ("Light movement on") for the room "Keuken" ("Kitchen"). See the [daylight example](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-3:-daylight) for the "sun is down" state.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-armed.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-movement-armed.jpg)
 
 ### 2.2. Motion has not been detected anymore
 When movement has not been detected anymore and it's dark, execute the action "Licht beweging uit" ("Light movement off") for the room "Keuken" ("Kitchen"). See the [daylight example](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-3:-daylight) for the "sun is down" state.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-disarmed.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-movement-disarmed.jpg)
 
 ### 2.3. Switch on using a switch
 When the dimmer has been switched on, execute the action "Light handmatig aan" ("Light manually on") for the room "Keuken" ("Kitchen").
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-on.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-switch-on.jpg)
 
 ### 2.4. Switch off using a switch
 When the dimmer has been switched off, execute the action "Light handmatig uit" ("Light manually off") for the room "Keuken" ("Kitchen").
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-off.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-switch-off.jpg)
 
 ### 2.5. Switch on using speech
 When we tell Homey to switch on the light, execute the action "Light handmatig aan" ("Light manually on") for the room "Keuken" ("Kitchen"). So we are re-using the action!
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-on.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-speech-on.jpg)
 
 ### 2.6. Switch off using speech
 When we tell Homey to switch off the light, execute the action "Light handmatig uit" ("Light manually off") for the room "Keuken" ("Kitchen"). So we are re-using the action!
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-off.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-speech-off.jpg)
 
 ### 2.7. Switching on the lights when needed
 So up until now, we haven't specified when the dimmer actually needs to go on. That's where the triggers we've configured come into play. In this flow we check when the trigger "Doe licht aan" ("Put on the lights") is fired, and accordingly, switch on the actual dimmer device.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-on.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-light-on.jpg)
 
 ### 2.8. Switching off the lights when needed
 The same goes for when the lights need to be switched off. In this flow we check when the trigger "Doe licht uit" ("Put off the lights") is fired, and accordingly, switch off the actual dimmer device.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-off.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-flow-light-off.jpg)
 
 # 3. The Magic: using the events!
 So up until now, we haven't specified anywhere when the states actually need to change, or when actions and triggers come into play. That's where events kick in.
@@ -136,4 +136,4 @@ When the action "Licht handmatig uit" ("Light manually off") is executed from a 
 Important: for this event we enable the checkbox to do not respect the priority of the state. Consider the situation where we've manually switched on the light, and now we want to switch it off. Because the manual state has priority and the off state does not, this event would NOT be fired. When we enable this checkbox, the event will be fired anyway, and we can set the state and execute our trigger (which will in turn run the flow which will switch off our dimmer).
  
 ### 3.5. Screenshot
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-events.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.assets/blob/master/wiki/nl.regoor.statecontrol/light-settings-events.jpg)
