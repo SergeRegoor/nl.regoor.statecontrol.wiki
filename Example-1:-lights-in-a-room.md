@@ -1,5 +1,7 @@
 # The goal
+Switching lights on and off in your flows is easy, you don't need State Control for that. When you have multiple devices (motion sensors, switches, speech, remotes) it gets a bit more complicated, especially when some devices should be overruling to others. For example, flicking the wall switch should have more priority than a motion sensor. For example, when you switch on the lights using speech, you probably don't want to have the lights switch off when the motion sensor does not detect motion anymore.
 
+As a secondary goal, personally I dislike having many flows that interact with the same devices. For example, I used to have 4 flows which switch on the light in my kitchen (motion detected, wall switch, speech, coming home when it's dark). When I wanted to enforce the dimming level, I needed to change all 4 flows. With the lighting solution in this example, I would only need to interact with the dimmer device once in a single flow, to turn on the dimmer with the desired dimming level.
 
 # The steps for settings and flows
 This example breaks down all settings and flows you will need for the lighting example. Here below is a short breakdown of what we're going to do.
