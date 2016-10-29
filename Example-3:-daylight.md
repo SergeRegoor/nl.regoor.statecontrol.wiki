@@ -18,5 +18,5 @@ I trigger this one at the start of the sunset cycle, to include the full dusk. I
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/daylight-flow-sundown.jpg)
 
 ## Using the state as condition in another flow
-Here you can see how I use the state in another flow, to check if the lights should be activated by movement.
+Here you can see how I use the state in another flow, in the middle column, to check if the lights should be activated by movement. The lights are activated in the right column using State Control actions. See the [light example](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-1:-lights-in-a-room) on how to do that.
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/daylight-flow-using.jpg)
