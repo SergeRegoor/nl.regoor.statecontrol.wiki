@@ -16,13 +16,13 @@ Note: for the second room you need to add similar flows, as the flows do the act
 Once the flows are set up, we can move on to the events. You see, with only the basic configuration and the flows, nothing will happen. That's because we haven't specified when the states should change, or when actions/triggers come into play.
 Note: for the second room, you don't need to add events! You can re-use the ones you already have.
 
-# The settings you need in State Control
+# 1. The settings you need in State Control
 Head over to the app's settings to start with the basic settings we need to make.
 
-### Group
+### 1.1. Group
 Add a group for the rooms in your home, if you haven't done so already. In my case I've added a group "Kamers" ("rooms" in Dutch). I've enabled the checkbox for events for this group.
 
-### States
+### 1.2. States
 I've added the following states in the "States" tab:
 
 1. "Licht uit" (translates to "Lights off"): the state for a room when the lights are off.
@@ -31,13 +31,13 @@ I've added the following states in the "States" tab:
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-states.jpg)
 
-### Section
+### 1.3. Section
 Add a section for each room. In the screenshot you can see the sections I have for the following rooms: "Keuken", "Eetkamer", "Zitkamer" and "Slaapkamer" (translate to "Kitchen", "Dining room", "Sitting room" and "Bed room").
 In this example we will focus on the section "Keuken" ("Kitchen").
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-sections.jpg)
 
-### Flow actions
+### 1.4. Flow actions
 We need flow actions to be able to execute in our flows. I've added the following actions:
 
 1. "Licht beweging aan" (translates to "Light movement on"): we will execute this action when movement has been detected.
@@ -47,7 +47,7 @@ We need flow actions to be able to execute in our flows. I've added the followin
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-actions.jpg)
 
-### Flow triggers
+### 1.5. Flow triggers
 We need flow triggers to be able to use in our flows, to determine when something needs to be done. I've added the following triggers:
 
 1. "Doe licht aan" (translates to "Put on the lights"): when State Control decides the lights need to be physically switched on, this trigger is used. We will use it later in a flow.
@@ -55,40 +55,40 @@ We need flow triggers to be able to use in our flows, to determine when somethin
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-triggers.jpg)
 
-# Flows
+# 2. Flows
 
-### Motion has been detected
+### 2.1. Motion has been detected
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-armed.jpg)
 
-### Motion has not been detected anymore
+### 2.2. Motion has not been detected anymore
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-disarmed.jpg)
 
-### Switch on using a switch
+### 2.3. Switch on using a switch
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-on.jpg)
 
-### Switch off using a switch
+### 2.4. Switch off using a switch
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-off.jpg)
 
-### Switch on using speech
+### 2.5. Switch on using speech
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-on.jpg)
 
-### Switch off using speech
+### 2.6. Switch off using speech
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-off.jpg)
 
-### Switching on the lights when needed
+### 2.7. Switching on the lights when needed
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-on.jpg)
 
-### Switching off the lights when needed
+### 2.8. Switching off the lights when needed
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-off.jpg)
 
-# The Magic: using the events!
+# 3. The Magic: using the events!
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-events.jpg)
