@@ -88,10 +88,12 @@ When we tell Homey to switch off the light, execute the action "Light handmatig 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-off.jpg)
 
 ### 2.7. Switching on the lights when needed
+So up until now, we haven't specified when the dimmer actually needs to go on. That's where the triggers we've configured come into play. In this flow we check when the trigger "Doe licht aan" ("Put on the lights") is fired, and accordingly, switch on the actual dimmer device.
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-on.jpg)
 
 ### 2.8. Switching off the lights when needed
+The same goes for when the lights need to be switched off. In this flow we check when the trigger "Doe licht uit" ("Put off the lights") is fired, and accordingly, switch off the actual dimmer device.
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-off.jpg)
 
