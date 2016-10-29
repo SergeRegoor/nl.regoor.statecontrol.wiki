@@ -2,10 +2,19 @@
 
 
 # The steps for settings and flows
+This example breaks down all settings and flows you will need for the lighting example. Here below is a short breakdown of what we're going to do.
 
-1. Sections, states, actions and triggers
-2. Flows
-3. Events
+### 1. Sections, states, actions and triggers
+First we will create a section for our room, and create the states we want for the room. Then we will configure the actions and triggers we will need.
+Note: when you're moving on to the second room, you don't need to add the states, actions and triggers again! Just add a section for the second room (and the third, etc). So you can re-use the states, actions and triggers.
+
+### 2. Flows
+After we've done the basic configuration, we can set up our flows.
+Note: for the second room you need to add similar flows, as the flows do the actual interaction with your devices.
+
+### 3. Events
+Once the flows are set up, we can move on to the events. You see, with only the basic configuration and the flows, nothing will happen. That's because we haven't specified when the states should change, or when actions/triggers come into play.
+Note: for the second room, you don't need to add events! You can re-use the ones you already have.
 
 # The settings you need in State Control
 Head over to the app's settings to start with the basic settings we need to make.
