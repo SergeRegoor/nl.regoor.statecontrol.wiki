@@ -28,9 +28,15 @@ We need flow actions to be able to execute in our flows. I've added the followin
 3. "Licht handmatig aan" (translates to "Light manually on"): executed when we flick the wall switch, or when we tell Homey to switch on the lights.
 4. "Licht handmatig uit" (translates to "Light manually off"): executed when we flick the wall switch, or when we tell Homey to switch off the lights.
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-sections.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-actions.jpg)
 
 ### Flow triggers
+We need flow triggers to be able to use in our flows, to determine when something needs to be done. I've added the following triggers:
+
+1. "Doe licht aan" (translates to "Put on the lights"): when State Control decides the lights need to be physically switched on, this trigger is used. We will use it later in a flow.
+2. "Doe licht uit" (translates to "Put off the lights"): when State Control decides the lights need to be physically switched off, this trigger is used. We will use it later in a flow.
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-triggers.jpg)
 
 # Flows
 
