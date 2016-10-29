@@ -1,5 +1,12 @@
 # The goal
 
+
+# The steps for settings and flows
+
+1. Sections, states, actions and triggers
+2. Flows
+3. Events
+
 # The settings you need in State Control
 Head over to the app's settings to start with the basic settings we need to make.
 
@@ -43,15 +50,27 @@ We need flow triggers to be able to use in our flows, to determine when somethin
 
 ### Motion has been detected
 
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-armed.jpg)
+
 ### Motion has not been detected anymore
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-disarmed.jpg)
 
 ### Switch on using a switch
 
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-on.jpg)
+
 ### Switch off using a switch
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-off.jpg)
 
 ### Switch on using speech
 
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-on.jpg)
+
 ### Switch off using speech
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-on.jpg)
 
 ### Switching on the lights when needed
 
