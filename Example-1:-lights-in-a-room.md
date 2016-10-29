@@ -103,17 +103,24 @@ So up until now, we haven't specified anywhere when the states actually need to 
 We specify the events in the app's settings as follows, and as you can see in the screenshot below.
 
 1. When the action "Licht beweging aan" ("Light movement on") is executed from a flow, do two things:
-- Set the state to "Licht beweging" ("Lights movement").
-- Trigger "Doe licht aan" ("Put on the lights").
+
+* Set the state to "Licht beweging" ("Lights movement").
+* Trigger "Doe licht aan" ("Put on the lights").
+
 2. When the action "Light beweging uit" ("Light movement off") is executed from a flow, do two things:
-- Set the state to "Licht uit" ("Lights off").
-- Trigger "Doe licht uit" ("Put off the lights").
+
+* Set the state to "Licht uit" ("Lights off").
+* Trigger "Doe licht uit" ("Put off the lights").
+
 3. When the action "Licht handmatig aan" ("Light manually on") is executed from a flow, do two things:
-- Set the state to "Licht handmatig" ("Lights manual").
-- Trigger "Doe licht aan" ("Put on the lights").
+
+* Set the state to "Licht handmatig" ("Lights manual").
+* Trigger "Doe licht aan" ("Put on the lights").
+
 4. When the action "Licht handmatig uit" ("Light manually off") is executed from a flow, do two things:
-- Set the state to "Licht uit" ("Lights off"). We set this state without respecting the priority (hence the asterisk).
-- Trigger "Doe licht uit" ("Put off the lights").
+
+* Set the state to "Licht uit" ("Lights off"). We set this state without respecting the priority (hence the asterisk).
+* Trigger "Doe licht uit" ("Put off the lights").
  
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-events.jpg)
