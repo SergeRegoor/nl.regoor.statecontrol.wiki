@@ -58,26 +58,32 @@ We need flow triggers to be able to use in our flows, to determine when somethin
 # 2. Flows
 
 ### 2.1. Motion has been detected
+When movement has been detected and it's dark, execute the action "Licht beweging aan" ("Light movement on") for the room "Keuken" ("Kitchen"). See the [daylight example](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-3:-daylight) for the "sun is down" state.
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-armed.jpg)
 
 ### 2.2. Motion has not been detected anymore
+When movement has not been detected anymore and it's dark, execute the action "Licht beweging uit" ("Light movement off") for the room "Keuken" ("Kitchen"). See the [daylight example](https://github.com/SergeRegoor/nl.regoor.statecontrol/wiki/Example-3:-daylight) for the "sun is down" state.
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-movement-disarmed.jpg)
 
 ### 2.3. Switch on using a switch
+When the dimmer has been switched on, execute the action "Light handmatig aan" ("Light manually on") for the room "Keuken" ("Kitchen").
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-on.jpg)
 
 ### 2.4. Switch off using a switch
+When the dimmer has been switched off, execute the action "Light handmatig uit" ("Light manually off") for the room "Keuken" ("Kitchen").
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-off.jpg)
 
 ### 2.5. Switch on using speech
+When we tell Homey to switch on the light, execute the action "Light handmatig aan" ("Light manually on") for the room "Keuken" ("Kitchen"). So we are re-using the action!
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-on.jpg)
 
 ### 2.6. Switch off using speech
+When we tell Homey to switch off the light, execute the action "Light handmatig uit" ("Light manually off") for the room "Keuken" ("Kitchen"). So we are re-using the action!
 
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-off.jpg)
 
