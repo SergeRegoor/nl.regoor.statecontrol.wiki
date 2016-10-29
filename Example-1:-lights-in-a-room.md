@@ -70,10 +70,16 @@ We need flow triggers to be able to use in our flows, to determine when somethin
 
 ### Switch off using speech
 
-![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-switch-on.jpg)
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-speech-off.jpg)
 
 ### Switching on the lights when needed
 
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-on.jpg)
+
 ### Switching off the lights when needed
 
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-flow-light-off.jpg)
+
 # The Magic: using the events!
+
+![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-events.jpg)
