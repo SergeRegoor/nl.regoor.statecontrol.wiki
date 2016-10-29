@@ -108,11 +108,16 @@ When the action "Licht beweging aan" ("Light movement on") is executed from a fl
 * Set the state to "Licht beweging" ("Lights movement").
 * Trigger "Doe licht aan" ("Put on the lights").
 
+Note: when the current state is "Light handmatig" ("Lights manual"), this event will not fire! That is because this event tries to set the state to a new state which does not have priority, while the current state does have priority. As a consequence, the trigger will also not be fired.
+
 ### 3.2. Light off based on movement
 When the action "Light beweging uit" ("Light movement off") is executed from a flow, do two things:
 
 * Set the state to "Licht uit" ("Lights off").
 * Trigger "Doe licht uit" ("Put off the lights").
+
+Note: when the current state is "Light handmatig" ("Lights manual"), this event will not fire! That is because this event tries to set the state to a new state which does not have priority, while the current state does have priority. As a consequence, the trigger will also not be fired.
+The result: lights will not switch off when no movement is detected anymore, in the case we've switched on the light manually using a switch, or speech.
 
 ### 3.3. Manually switching on lights
 When the action "Licht handmatig aan" ("Light manually on") is executed from a flow, do two things:
@@ -125,6 +130,8 @@ When the action "Licht handmatig uit" ("Light manually off") is executed from a 
 
 * Set the state to "Licht uit" ("Lights off"). We set this state without respecting the priority (hence the asterisk).
 * Trigger "Doe licht uit" ("Put off the lights").
+
+Important: for this event we enable the checkbox to do not respect the priority of the state. Consider the situation where we've manually switched on the light, and now we want to switch it off. Because the manual state has priority and the off state does not, this event would NOT be fired. When we enable this checkbox, the event will be fired anyway, and we can set the state and execute our trigger (which will in turn run the flow which will switch off our dimmer).
  
 ### 3.5. Screenshot
 ![](https://github.com/SergeRegoor/nl.regoor.statecontrol/blob/master/assets/wiki/light-settings-events.jpg)
